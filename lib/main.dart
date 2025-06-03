@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_platform_blur/blurred_block.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
-
-import 'blurred_block.dart';
 
 void main() => runApp(const MyApp());
 
@@ -39,11 +38,13 @@ class _MyAppState extends State<MyApp> {
       home: Scaffold(
         body: Stack(
           children: [
-            GoogleMap(
-              onMapCreated: _onMapCreated,
-              initialCameraPosition: CameraPosition(
-                target: _center,
-                zoom: 11.0,
+            Positioned.fill(
+              child: GoogleMap(
+                onMapCreated: _onMapCreated,
+                initialCameraPosition: CameraPosition(
+                  target: _center,
+                  zoom: 11.0,
+                ),
               ),
             ),
             const Center(
