@@ -7,7 +7,7 @@ class BlurredBlock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ClipRRect(
+    return ClipRSuperellipse(
       borderRadius: BorderRadius.circular(50),
       child: Container(
         width: 200,
