@@ -7,8 +7,8 @@ class BlurredBlock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ClipRRect(
-      borderRadius: BorderRadius.circular(50),
+    return ClipPath(
+      clipper: const ShapeBorderClipper(shape: CircleBorder()),
       child: Container(
         width: 200,
         height: 200,
